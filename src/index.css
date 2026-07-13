@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Geist", system-ui, -apple-system, sans-serif;
+
+  --color-brand-primary: #311706;
+  --color-brand-secondary: #904c29;
+  --color-brand-cream: #fdf9f1;
+  --color-brand-cream-dark: #f1ede6;
+  --color-brand-green: #545d31;
+  --color-brand-taupe: #726e66;
+  --color-brand-border: #d1cec7;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-cream);
+    color: #1c1c17;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@media print {
+  body {
+    background-color: white !important;
+    color: black !important;
+  }
+  header, footer, nav, aside, main, section, div:not(#printable-receipt-modal):not(#printable-receipt-modal *), button, select {
+    display: none !important;
+  }
+  #printable-receipt-modal {
+    display: block !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: white !important;
+    color: black !important;
+    box-shadow: none !important;
+  }
+}

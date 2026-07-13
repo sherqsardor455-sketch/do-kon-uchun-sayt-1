@@ -1,0 +1,6 @@
+{
+  "name": "Sherqul Bobo",
+  "description": "Sherqul Bobo oziq-ovqat do'koni uchun zamonaviy xizmat, mijozlar va boshqaruv tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
